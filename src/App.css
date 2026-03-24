@@ -1,38 +1,153 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  font-family: Arial, sans-serif;
+  background: #081018;
+  color: #d9e2ec;
+  line-height: 1.6;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+a {
+  color: #64ffda;
+  text-decoration: none;
 }
 
-.App-header {
-  background-color: #282c34;
+.hero {
   min-height: 100vh;
+  padding: 2rem 8%;
+  background:
+    radial-gradient(circle at top right, rgba(100, 255, 218, 0.12), transparent 30%),
+    linear-gradient(135deg, #081018, #0f172a 60%, #07111f);
+}
+
+.nav {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  flex-wrap: wrap;
 }
 
-.App-link {
-  color: #61dafb;
+.nav h1 {
+  color: #64ffda;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hero-content {
+  max-width: 760px;
+  margin-top: 7rem;
+}
+
+.tag {
+  color: #64ffda;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content h2 {
+  font-size: 2.7rem;
+  color: #f8fafc;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  color: #b8c4d4;
+  margin-bottom: 1.5rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background: #64ffda;
+  color: #081018;
+  padding: 0.8rem 1.3rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #64ffda;
+  border: 1px solid #64ffda;
+}
+
+.section {
+  padding: 4rem 8%;
+}
+
+.section h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #f8fafc;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.card {
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(100, 255, 218, 0.15);
+  border-radius: 14px;
+  padding: 1.4rem;
+}
+
+.card h4 {
+  color: #64ffda;
+  margin-bottom: 0.7rem;
+}
+
+/* .skills {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1rem;
+} */
+
+.skills li {
+  background: #0f172a;
+  border: 1px solid rgba(100, 255, 218, 0.18);
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+}
+
+.footer {
+  text-align: center;
+  padding: 2rem;
+  color: #7f8ea3;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    gap: 1rem;
   }
-  to {
-    transform: rotate(360deg);
+
+  .hero-content {
+    margin-top: 4rem;
+  }
+
+  .hero-content h2 {
+    font-size: 2rem;
   }
 }
